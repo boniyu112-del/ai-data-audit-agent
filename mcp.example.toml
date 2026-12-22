@@ -1,0 +1,8 @@
+# Windows. Start the client with this repository as its working directory.
+[mcp_servers.ai_audit_normal]
+command = '.\.venv\Scripts\python.exe'
+args = ["-B", "server.py"]
+
+[mcp_servers.ai_audit_anomaly]
+command = '.\.venv\Scripts\python.exe'
+args = ["-B", "audit_case/server.py"]
